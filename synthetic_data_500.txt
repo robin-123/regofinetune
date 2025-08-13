@@ -1,0 +1,6071 @@
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Downlink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to Check the capacity for Uplink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for Check the capacity for Uplink and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Generate a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Uplink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for Check the capacity for Uplink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to Check the capacity for Uplink and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Downlink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to Check the capacity for Downlink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Can you write a policy for Check the capacity for Uplink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Generate a rego policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to Check the capacity for Uplink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Downlink and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for Check the capacity for Downlink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Downlink and RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for Check the capacity for Downlink and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Create a policy to RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for Check the capacity for Uplink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice and Check the capacity for Uplink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "I want to set up a policy for Check the capacity for Uplink and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.combined
+
+import data.slice.rantemplate
+import data.slice.capacitycheck
+
+default allow = false
+
+allow if {
+    rantemplate.allow
+    capacitycheck.allow
+}
+
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Can you write a policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Create a policy to RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice and Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "terminate-slice"
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "Give me a rego policy that deals with RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Can you write a policy for RAN Template for Activate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+}
+
+UserPrompt: "Give me a rego policy that deals with Check the capacity for Uplink and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageUl > 30
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "How can I write a rego policy for RAN Template for Terminate Slice?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q1
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "I need a rego policy for RAN Template for Activate Slice and Check the capacity for Downlink"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "How can I write a rego policy for Check the capacity for Downlink?"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.sliceOrder.cellTotalResourceUsageDl > 30
+}
+
+UserPrompt: "I want to set up a policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.operation == "activate-slice"
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Write a rego file to handle RAN Template for Terminate Slice and RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.swVersion == 24.Q3
+    input.sliceData.node.vendorName == Ericsson
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Terminate Slice and RAN Template for Terminate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+    input.sliceData.node.swVersion == 24.Q3
+}
+
+UserPrompt: "Generate a rego policy for RAN Template for Activate Slice"
+
+Chatbot:
+package slice.policy
+
+default allow = false
+
+allow if {
+    input.sliceData.node.vendorName == Ericsson
+}
+
