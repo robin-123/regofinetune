@@ -1,0 +1,142 @@
+Use Case,Description,MO Type,Full Path,Attribute,Operation,Value,Response
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,30,"{""upload"": 30, ""download"": 30}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,30,"{""upload"": 30, ""download"": 30}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Ericsson_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Ericsson_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q3%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q3,Ericsson_2024_Q3%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Ericsson_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Ericsson_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Ericsson_2024_Q3%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q3%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q3,Ericsson_2024_Q3%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,20,"{""upload"": 20, ""download"": 20}"
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,40,"{""upload"": 40, ""download"": 40}"
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,50,"{""upload"": 50, ""download"": 50}"
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,25,"{""upload"": 25, ""download"": 25}"
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,35,"{""upload"": 35, ""download"": 35}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,20,"{""upload"": 20, ""download"": 20}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,25,"{""upload"": 25, ""download"": 25}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,40,"{""upload"": 40, ""download"": 40}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,50,"{""upload"": 50, ""download"": 50}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,45,"{""upload"": 45, ""download"": 45}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Nokia_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Nokia_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Nokia_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Nokia_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Huawei_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Huawei_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Huawei_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Huawei_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Samsung,Samsung_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Samsung_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Samsung_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Samsung,Samsung_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Samsung_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,operation,EQUALS,activate-slice,Samsung_2024_Q2%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Nokia_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Nokia_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Nokia_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Nokia_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Huawei_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Huawei_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Huawei_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Huawei_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Samsung,Samsung_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Samsung_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Samsung_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Samsung,Samsung_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q2,Samsung_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,operation,EQUALS,terminate-slice,Samsung_2024_Q2%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,operation,EQUALS,modify-slice,Ericsson_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Ericsson_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,operation,EQUALS,modify-slice,Ericsson_2024_Q3%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q3%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,24.Q3,Ericsson_2024_Q3%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,operation,EQUALS,modify-slice,Nokia_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Nokia_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,operation,EQUALS,modify-slice,Huawei_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,Huawei_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Ericsson_2024_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-down,Ericsson_2024_Q1%2Fscaling%2FScaleDownTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Nokia_2024_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-down,Nokia_2024_Q1%2Fscaling%2FScaleDownTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Huawei_2024_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-down,Huawei_2024_Q1%2Fscaling%2FScaleDownTemplate.jinja?ref=main
+Monitor Slice,Check slice health status,cells,sliceData.sliceOrder,healthStatus,LESS THAN,70,"{""action"": ""alert"", ""threshold"": 70}"
+Monitor Slice,Check slice health status,cells,sliceData.sliceOrder,healthStatus,LESS THAN,60,"{""action"": ""restart"", ""threshold"": 60}"
+Monitor Slice,Check slice health status,node,sliceData.node,cpuUsage,GREATER THAN,85,"{""action"": ""throttle"", ""limit"": 85}"
+Monitor Slice,Check slice health status,node,sliceData.node,memoryUsage,GREATER THAN,90,"{""action"": ""evict"", ""limit"": 90}"
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,3,Ericsson_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,operation,EQUALS,recover-slice,Ericsson_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,3,Nokia_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,vendorName,EQUALS,Nokia,Nokia_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,operation,EQUALS,recover-slice,Nokia_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,3,Huawei_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,vendorName,EQUALS,Huawei,Huawei_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,operation,EQUALS,recover-slice,Huawei_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Audit Slice,Log slice activation events,node,sliceData.node,operation,CONTAINS,activate,logger%2Factivate.log
+Audit Slice,Log slice termination events,node,sliceData.node,operation,CONTAINS,terminate,logger%2Fterminate.log
+Audit Slice,Log slice modification events,node,sliceData.node,operation,CONTAINS,modify,logger%2Fmodify.log
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,loadLevel,GREATER THAN,95,emergency%2Fshutdown.jinja
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,emergencyMode,EQUALS,TRUE,emergency%2Fforced_shutdown.jinja
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,60,"{""upload"": 60, ""download"": 60}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,60,"{""upload"": 60, ""download"": 60}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Ericsson,Ericsson_2025_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,25.Q1,Ericsson_2025_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,25.Q1,Ericsson_2025_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,25.Q1,Ericsson_2025_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Ericsson_2025_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Monitor Slice,Check slice health status,cells,sliceData.sliceOrder,healthStatus,LESS THAN,50,"{""action"": ""shutdown"", ""threshold"": 50}"
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,5,Ericsson_2025_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Audit Slice,Log slice activation events,node,sliceData.node,operation,CONTAINS,activate,logger%2Factivate_v2.log
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,loadLevel,GREATER THAN,98,emergency%2Fimmediate_shutdown.jinja
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,10,"{""upload"": 10, ""download"": 10}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,10,"{""upload"": 10, ""download"": 10}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,ZTE,ZTE_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,ZTE_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,ZTE,ZTE_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,ZTE_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,ZTE,ZTE_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,24.Q1,ZTE_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,ZTE_2024_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-down,ZTE_2024_Q1%2Fscaling%2FScaleDownTemplate.jinja?ref=main
+Monitor Slice,Check slice health status,node,sliceData.node,cpuUsage,GREATER THAN,75,"{""action"": ""alert"", ""limit"": 75}"
+Monitor Slice,Check slice health status,node,sliceData.node,memoryUsage,GREATER THAN,80,"{""action"": ""warn"", ""limit"": 80}"
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,2,ZTE_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Audit Slice,Log slice events,node,sliceData.node,operation,CONTAINS,slice,logger%2Fall.log
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,loadLevel,GREATER THAN,90,emergency%2Fsoft_shutdown.jinja
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,70,"{""upload"": 70, ""download"": 70}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,70,"{""upload"": 70, ""download"": 70}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,swVersion,EQUALS,23.Q4,Ericsson_2023_Q4%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,swVersion,EQUALS,23.Q4,Ericsson_2023_Q4%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,swVersion,EQUALS,23.Q4,Ericsson_2023_Q4%2Fmodification%2FModifyTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Ericsson_2023_Q4%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Monitor Slice,Check slice health status,cells,sliceData.sliceOrder,healthStatus,LESS THAN,80,"{""action"": ""degrade"", ""threshold"": 80}"
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,1,Ericsson_2023_Q4%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Audit Slice,Log all operations,node,sliceData.node,operation,CONTAINS,*,logger%2Fall_ops.log
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,loadLevel,GREATER THAN,85,emergency%2Fcaution_shutdown.jinja
+Capacity Check UL,Check the capacity for Uplink,cells,sliceData.sliceOrder,cellTotalResourceUsageUl,GREATER THAN,15,"{""upload"": 15, ""download"": 15}"
+Capacity Check DL,Check the capacity for Downlink,cells,sliceData.sliceOrder,cellTotalResourceUsageDl,GREATER THAN,15,"{""upload"": 15, ""download"": 15}"
+Activate Slice,RAN Template for Activate Slice,node,sliceData.node,vendorName,EQUALS,Motorola,Motorola_2024_Q1%2Factivation%2FBaseTemplate.jinja?ref=main
+Terminate Slice,RAN Template for Terminate Slice,node,sliceData.node,vendorName,EQUALS,Motorola,Motorola_2024_Q1%2Ftermination%2FSliceTerminationTemplate.jinja?ref=main
+Modify Slice,RAN Template for Modify Slice,node,sliceData.node,vendorName,EQUALS,Motorola,Motorola_2024_Q1%2Fmodification%2FModifyTemplate.jinja?ref=main
+Scale Slice,RAN Template for Scaling Slice,cells,sliceData.sliceOrder,scalingTrigger,EQUALS,scale-up,Motorola_2024_Q1%2Fscaling%2FScaleUpTemplate.jinja?ref=main
+Monitor Slice,Check slice health status,node,sliceData.node,cpuUsage,GREATER THAN,95,"{""action"": ""halt"", ""limit"": 95}"
+Recovery Slice,Trigger recovery on failure,node,sliceData.node,failureCount,GREATER THAN,4,Motorola_2024_Q1%2Frecovery%2FRecoveryTemplate.jinja?ref=main
+Audit Slice,Log slice events,node,sliceData.node,operation,CONTAINS,event,logger%2Fevents.log
+Emergency Shutdown,Force shutdown on critical overload,node,sliceData.node,loadLevel,GREATER THAN,100,emergency%2Fmax_shutdown.jinja
